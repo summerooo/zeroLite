@@ -1,0 +1,1 @@
+import{h as e,r as t,y as n}from"./index-CeXcTk5E.js";var r={};function i(t,r){return n(),e(`div`,null,` Not Found `)}var a=t(r,[[`render`,i]]);export{a as default};

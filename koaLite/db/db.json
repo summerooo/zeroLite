@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "nickName": "超级管理员",
+      "password": "admin",
+      "phonenumber": "18888888888",
+      "status": "0",
+      "roleId": 1,
+      "remark": "系统超级管理员"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "roleName": "超级管理员",
+      "roleKey": "admin",
+      "roleSort": 1,
+      "status": "0",
+      "menuIds": [100, 101, 102, 103],
+      "remark": "超级管理员，拥有系统所有菜单权限"
+    }
+  ],
+  "menus": [
+    {
+      "id": 100,
+      "parentId": 0,
+      "menuType": "M",
+      "icon": "Setting",
+      "orderNum": 1,
+      "menuName": "系统管理",
+      "path": "/system",
+      "visible": "0",
+      "status": "0"
+    },
+    {
+      "id": 101,
+      "parentId": 100,
+      "menuType": "C",
+      "icon": "User",
+      "orderNum": 1,
+      "menuName": "用户管理",
+      "path": "/system/user",
+      "visible": "0",
+      "status": "0"
+    },
+    {
+      "id": 102,
+      "parentId": 100,
+      "menuType": "C",
+      "icon": "UserFilled",
+      "orderNum": 2,
+      "menuName": "角色管理",
+      "path": "/system/role",
+      "visible": "0",
+      "status": "0"
+    },
+    {
+      "id": 103,
+      "parentId": 100,
+      "menuType": "C",
+      "icon": "Menu",
+      "orderNum": 3,
+      "menuName": "菜单管理",
+      "path": "/system/menu",
+      "visible": "0",
+      "status": "0"
+    }
+  ]
+}

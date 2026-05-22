@@ -1,0 +1,1 @@
+import{n as e,t}from"./api-g5AvksBW.js";var{api:n}=e,r=e=>t.get(`${n}/menu/list`,{params:e}),i=e=>t.post(`${n}/menu/add`,e),a=e=>t.post(`${n}/menu/update`,e),o=e=>t.post(`${n}/menu/delete`,e);export{a as i,o as n,r,i as t};

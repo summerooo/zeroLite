@@ -1,0 +1,2 @@
+{"level":30,"time":"2026-05-20T09:26:12.610Z","host":"localhost:1116","method":"OPTIONS","url":"/user/info","query":{},"requestBody":{},"responseBody":"","status":204,"duration":3,"user":null,"msg":"request"}
+{"level":30,"time":"2026-05-20T09:26:12.616Z","host":"localhost:1116","method":"OPTIONS","url":"/user/list?pageSize=1","query":{"pageSize":"1"},"requestBody":{},"responseBody":"","status":204,"duration":0,"user":null,"msg":"request"}

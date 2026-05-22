@@ -1,0 +1,1 @@
+import{n as e,t}from"./api-g5AvksBW.js";var{api:n}=e,r=e=>t.get(`${n}/role/list`,{params:e}),i=()=>t.get(`${n}/role/all`),a=e=>t.post(`${n}/role/add`,e),o=e=>t.post(`${n}/role/update`,e),s=e=>t.post(`${n}/role/delete`,e);export{o as a,r as i,s as n,i as r,a as t};
